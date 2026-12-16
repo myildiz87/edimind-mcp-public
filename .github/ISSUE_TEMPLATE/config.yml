@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contact by email (for files that must not be public)
+    url: mailto:yildizz.mustafa@gmail.com
+    about: Send anonymised sample files or questions privately.

@@ -1,0 +1,58 @@
+edimind-mcp License (proprietary, free of charge)
+
+Copyright (c) 2026 Mustafa YILDIZ. All rights reserved.
+
+This license applies to the software package "edimind-mcp", including its code,
+definition files and documentation (the "Software"). Components of other authors
+that are listed in THIRD_PARTY_NOTICES.md remain under their own licenses.
+
+1. Permission to use
+   You may install and use the Software free of charge, for private and commercial
+   purposes, including inside your own organisation and together with AI assistants
+   and MCP clients of your choice. You may make copies only as needed for such use
+   (for example installation, backups and internal testing).
+
+2. Restrictions
+   Except where applicable law expressly allows it despite this restriction, you may not:
+   a) copy, publish, distribute, sell, rent, sublicense or otherwise make the Software,
+      or any part of it (including the definition files), available to third parties,
+      other than by pointing them to the official distribution channels;
+   b) modify, translate or create derivative works of the Software, or extract its
+      definition files or rules to build a competing product or data set;
+   c) decompile, disassemble or reverse engineer the Software;
+   d) offer the Software, or a product built mainly on it, as a hosted or managed service
+      to third parties;
+   e) remove or change copyright, license or attribution notices.
+
+3. Your data
+   The Software processes the messages you give it locally on your computer. The author
+   does not receive, collect or store your data through the Software.
+
+4. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, ACCURACY AND NON-INFRINGEMENT. Validation results, explanations
+   and generated test messages are aids only. They do not replace the checks agreed with
+   your trading partners, and you remain responsible for the messages you send.
+
+5. Limitation of liability
+   TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHOR (MUSTAFA YILDIZ) SHALL NOT BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING INDIRECT OR CONSEQUENTIAL DAMAGES, LOST
+   PROFITS, LOST DATA, PRODUCTION STOPS OR REJECTED DELIVERIES, ARISING FROM OR IN
+   CONNECTION WITH THE SOFTWARE OR ITS USE. Nothing in this license limits liability
+   that cannot be limited by law, such as liability for intent or gross negligence
+   where the law does not allow such a limit.
+
+6. Termination
+   This license ends automatically if you breach it. You must then stop using the
+   Software and delete your copies.
+
+7. Trademarks
+   This license grants no right to use the name "edimind" or any logo. VDA, EDIFACT,
+   X12, SAP, GS1 and other names are trademarks of their respective owners and are used
+   only to describe compatibility. The Software is not affiliated with, endorsed by or
+   sponsored by any of them.
+
+8. Governing law
+   This license is governed by the laws of the Republic of Turkey. The courts of
+   Istanbul have jurisdiction, unless mandatory consumer law gives you another forum.
