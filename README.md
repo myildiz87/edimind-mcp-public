@@ -17,6 +17,8 @@ It runs **locally** on your computer. No message content is sent anywhere, and n
 > This repository holds documentation and the issue tracker. The package itself is published on
 > [npm](https://www.npmjs.com/package/edimind-mcp); its source code is not public.
 
+**Need SAP IDoc mappings or IDoc status help?** See the paid companion tool, [EDI Reference MCP on Apify](https://apify.com/myildiz87/edi-reference-mcp).
+
 ## Supported standards
 
 | Family | Messages | Status |
@@ -116,7 +118,23 @@ plain-language explanations, test message generation and lookups.
 
 Deeper content checks (for example package and quantity consistency in VDA 4913, call-off code rules in VDA 4905,
 amount and VAT reconciliation in INVOIC), bulk validation and mapping suggestions are planned as a separate paid
-service. The free result says so with `contentChecked: false`.
+service. The free result says so with `contentChecked: false`. The EDI Reference MCP below is a different tool: it
+answers reference questions and does not check messages.
+
+## Companion tool: EDI Reference MCP (paid, SAP IDoc mapping)
+
+Working with SAP? **[EDI Reference MCP on Apify](https://apify.com/myildiz87/edi-reference-mcp)** is a separate hosted MCP server by the
+same author. It goes further than the free `edi_lookup` tool:
+
+| Question | Example |
+| --- | --- |
+| Where does an EDIFACT field go in SAP? | `LOC 11` of a DELFOR: IDoc field `E1EDP10-DFABL` |
+| Why is my IDoc stuck? | Status 51: meaning, typical causes, which transactions to check |
+| What does a code or segment mean, and how is a message built? | Full D.96A code lists, segments and message structures |
+
+Pay per answer: $0.005 for an EDIFACT lookup, $0.02 for an SAP answer; failed calls are free. It needs an Apify
+account and accepts short identifiers only (codes, segment tags, message types, status numbers), never whole messages.
+SAP answers describe typical practice; check them in your own system.
 
 ## Privacy
 
