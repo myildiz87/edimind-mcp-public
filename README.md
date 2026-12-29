@@ -68,7 +68,7 @@ AI agents:
       "severity": "error",
       "explanation": {
         "lang": "en",
-        "what": "The trailer says there are 1 records of type 714, but the file contains 2.",
+        "what": "The trailer says there is 1 record of type 714, but the file contains 2.",
         "likelyCause": "A record was added or removed after the trailer was calculated.",
         "fix": "Set Number of 714 records in the trailer to 0000002, or restore the missing/extra record."
       },
